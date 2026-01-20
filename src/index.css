@@ -1,0 +1,12 @@
+/* src/index.css */
+
+/* 1. Base styles (includes preflight, but preflight is disabled in tailwind.config.js) */
+@tailwind base;
+
+/* 2. Component classes (e.g., container, default forms) */
+@tailwind components;
+
+/* 3. Utility classes (e.g., text-xl, bg-blue-500) */
+@tailwind utilities;
+
+/* Add any custom CSS here if needed */
